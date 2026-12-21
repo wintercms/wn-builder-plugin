@@ -48,3 +48,4 @@
     - "The permissions data table is now scrollable and will stretch to full height."
 "2.1.1": "Fix issue when creating new plugins"
 "2.2.0": "Support Winter v1.2.13+"
+"2.2.1": "Allow composer/installers ^2.4, which fixes the GHSA-cq4x-wmwc-7frq path traversal advisory that makes Composer block the 1.x versions."
